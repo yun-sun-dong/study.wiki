@@ -15,3 +15,7 @@
   * 용어2-1
 # 문서링크
 [Test] (https://github.com/yun-sun-dong/study)
+
+[미생성 문서1](http://github.com/yun-sun-dong/study/wiki/미생성)
+
+[[미생성 문서2]]
